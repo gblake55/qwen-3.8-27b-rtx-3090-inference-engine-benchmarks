@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 462" width="880" height="462" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Reading a long prompt: prompt-processing speed">
+<rect x="0.5" y="0.5" width="879" height="461" rx="12" fill="#fcfcfb" stroke="#e4e3de"/>
+<text x="28" y="40" font-size="18" font-weight="600" fill="#0b0b0b">Reading a long prompt: prompt-processing speed</text>
+<text x="28" y="62" font-size="13" fill="#52514e">Tokens per second while ingesting a cold 21,136-token prompt. Higher is better.</text>
+<line x1="238" y1="86" x2="238" y2="388" stroke="#e4e3de"/>
+<text x="226" y="106" font-size="13" text-anchor="end" fill="#0b0b0b" font-weight="600">NInfer</text>
+<path d="M238,92 h529.3 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-529.3 z" fill="#2a78d6"/>
+<text x="779.3" y="106" font-size="13" font-weight="600" fill="#0b0b0b">2,616<tspan font-weight="400" fill="#8a8983"> tok/s</tspan></text>
+<text x="226" y="144" font-size="13" text-anchor="end" fill="#0b0b0b">megakernel</text>
+<path d="M238,130 h343.4 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-343.4 z" fill="#2a78d6"/>
+<text x="593.4" y="144" font-size="13" font-weight="600" fill="#0b0b0b">1,704<tspan font-weight="400" fill="#8a8983"> tok/s</tspan></text>
+<text x="226" y="182" font-size="13" text-anchor="end" fill="#0b0b0b">Stock vLLM (video) †</text>
+<path d="M238,168 h261.0 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-261.0 z" fill="#d2d1ca"/>
+<text x="511.0" y="182" font-size="13" font-weight="600" fill="#0b0b0b">1,300<tspan font-weight="400" fill="#8a8983"> tok/s</tspan></text>
+<text x="226" y="220" font-size="13" text-anchor="end" fill="#0b0b0b">llama.cpp (stock, 4 slots)</text>
+<path d="M238,206 h249.2 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-249.2 z" fill="#2a78d6"/>
+<text x="499.2" y="220" font-size="13" font-weight="600" fill="#0b0b0b">1,242<tspan font-weight="400" fill="#8a8983"> tok/s</tspan></text>
+<text x="226" y="258" font-size="13" text-anchor="end" fill="#0b0b0b">Ollama (baseline)</text>
+<path d="M238,244 h247.2 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-247.2 z" fill="#a3a29b"/>
+<text x="497.2" y="258" font-size="13" font-weight="600" fill="#0b0b0b">1,232<tspan font-weight="400" fill="#8a8983"> tok/s</tspan></text>
+<text x="226" y="296" font-size="13" text-anchor="end" fill="#0b0b0b">HyperQwen (DFlash2)</text>
+<path d="M238,282 h243.7 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-243.7 z" fill="#2a78d6"/>
+<text x="493.7" y="296" font-size="13" font-weight="600" fill="#0b0b0b">1,215<tspan font-weight="400" fill="#8a8983"> tok/s</tspan></text>
+<text x="226" y="334" font-size="13" text-anchor="end" fill="#0b0b0b">Ternary Bonsai 2.5 *</text>
+<path d="M238,320 h237.6 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-237.6 z" fill="#2a78d6"/>
+<text x="487.6" y="334" font-size="13" font-weight="600" fill="#0b0b0b">1,185<tspan font-weight="400" fill="#8a8983"> tok/s</tspan></text>
+<text x="226" y="372" font-size="13" text-anchor="end" fill="#0b0b0b">HyperQwen (MTP, 8-bit KV)</text>
+<path d="M238,358 h231.1 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-231.1 z" fill="#2a78d6"/>
+<text x="481.1" y="372" font-size="13" font-weight="600" fill="#0b0b0b">1,153<tspan font-weight="400" fill="#8a8983"> tok/s</tspan></text>
+<rect x="28" y="409" width="14" height="10" rx="2" fill="#2a78d6"/>
+<text x="48" y="418" font-size="12" fill="#52514e">measured here</text>
+<rect x="145" y="409" width="14" height="10" rx="2" fill="#a3a29b"/>
+<text x="165" y="418" font-size="12" fill="#52514e">Ollama baseline</text>
+<rect x="275" y="409" width="14" height="10" rx="2" fill="#d2d1ca"/>
+<text x="295" y="418" font-size="12" fill="#52514e">† quoted from the video, not measured here</text>
+<text x="28" y="444" font-size="11.5" fill="#8a8983">Speed = prompt tokens / time to first token, so it includes each engine's request overhead.</text>
+</svg>

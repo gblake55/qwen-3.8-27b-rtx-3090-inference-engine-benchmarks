@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 374" width="880" height="374" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Reading a long prompt: the wait you actually feel">
+<rect x="0.5" y="0.5" width="879" height="373" rx="12" fill="#fcfcfb" stroke="#e4e3de"/>
+<text x="28" y="40" font-size="18" font-weight="600" fill="#0b0b0b">Reading a long prompt: the wait you actually feel</text>
+<text x="28" y="62" font-size="13" fill="#52514e">Seconds until the first token after sending a cold 21,136-token prompt. Lower is better.</text>
+<line x1="238" y1="86" x2="238" y2="350" stroke="#e4e3de"/>
+<text x="226" y="106" font-size="13" text-anchor="end" fill="#0b0b0b" font-weight="600">NInfer</text>
+<path d="M238,92 h216.3 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-216.3 z" fill="#2a78d6"/>
+<text x="466.3" y="106" font-size="13" font-weight="600" fill="#0b0b0b">8.1<tspan font-weight="400" fill="#8a8983"> s</tspan></text>
+<text x="226" y="144" font-size="13" text-anchor="end" fill="#0b0b0b">megakernel</text>
+<path d="M238,130 h333.3 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-333.3 z" fill="#2a78d6"/>
+<text x="583.3" y="144" font-size="13" font-weight="600" fill="#0b0b0b">12.4<tspan font-weight="400" fill="#8a8983"> s</tspan></text>
+<text x="226" y="182" font-size="13" text-anchor="end" fill="#0b0b0b">llama.cpp (stock, 4 slots)</text>
+<path d="M238,168 h458.4 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-458.4 z" fill="#2a78d6"/>
+<text x="708.4" y="182" font-size="13" font-weight="600" fill="#0b0b0b">17<tspan font-weight="400" fill="#8a8983"> s</tspan></text>
+<text x="226" y="220" font-size="13" text-anchor="end" fill="#0b0b0b">Ollama (baseline)</text>
+<path d="M238,206 h461.1 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-461.1 z" fill="#a3a29b"/>
+<text x="711.1" y="220" font-size="13" font-weight="600" fill="#0b0b0b">17.1<tspan font-weight="400" fill="#8a8983"> s</tspan></text>
+<text x="226" y="258" font-size="13" text-anchor="end" fill="#0b0b0b">HyperQwen (DFlash2)</text>
+<path d="M238,244 h469.3 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-469.3 z" fill="#2a78d6"/>
+<text x="719.3" y="258" font-size="13" font-weight="600" fill="#0b0b0b">17.4<tspan font-weight="400" fill="#8a8983"> s</tspan></text>
+<text x="226" y="296" font-size="13" text-anchor="end" fill="#0b0b0b">Ternary Bonsai 2.5 *</text>
+<path d="M238,282 h480.2 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-480.2 z" fill="#2a78d6"/>
+<text x="730.2" y="296" font-size="13" font-weight="600" fill="#0b0b0b">17.8<tspan font-weight="400" fill="#8a8983"> s</tspan></text>
+<text x="226" y="334" font-size="13" text-anchor="end" fill="#0b0b0b">HyperQwen (MTP, 8-bit KV)</text>
+<path d="M238,320 h493.8 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-493.8 z" fill="#2a78d6"/>
+<text x="743.8" y="334" font-size="13" font-weight="600" fill="#0b0b0b">18.3<tspan font-weight="400" fill="#8a8983"> s</tspan></text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Many requests at once: total throughput">
+<rect x="0.5" y="0.5" width="879" height="559" rx="12" fill="#1a1a19" stroke="#33332f"/>
+<text x="28" y="40" font-size="18" font-weight="600" fill="#f0efec">Many requests at once: total throughput</text>
+<text x="28" y="62" font-size="13" fill="#c3c2b7">Combined tokens per second across all in-flight requests (300-token answers). Higher is better.</text>
+<rect x="28" y="81" width="14" height="4" rx="2" fill="#3987e5"/>
+<text x="48" y="88" font-size="12" fill="#c3c2b7">HyperQwen (batch mode)</text>
+<rect x="258" y="81" width="14" height="4" rx="2" fill="#d95926"/>
+<text x="278" y="88" font-size="12" fill="#c3c2b7">HyperQwen (MTP, 8-bit KV)</text>
+<rect x="488" y="81" width="14" height="4" rx="2" fill="#199e70"/>
+<text x="508" y="88" font-size="12" fill="#c3c2b7">megakernel (4 slots)</text>
+<rect x="28" y="101" width="14" height="4" rx="2" fill="#c98500"/>
+<text x="48" y="108" font-size="12" fill="#c3c2b7">llama.cpp (stock, 4 slots)</text>
+<rect x="258" y="101" width="14" height="4" rx="2" fill="#d55181"/>
+<text x="278" y="108" font-size="12" fill="#c3c2b7">Ollama (baseline)</text>
+<line x1="78" y1="464.0" x2="648" y2="464.0" stroke="#2b2b28"/>
+<text x="68" y="468.0" font-size="12" text-anchor="end" fill="#8f8e86">0</text>
+<line x1="78" y1="385.5" x2="648" y2="385.5" stroke="#2b2b28"/>
+<text x="68" y="389.5" font-size="12" text-anchor="end" fill="#8f8e86">250</text>
+<line x1="78" y1="307.0" x2="648" y2="307.0" stroke="#2b2b28"/>
+<text x="68" y="311.0" font-size="12" text-anchor="end" fill="#8f8e86">500</text>
+<line x1="78" y1="228.5" x2="648" y2="228.5" stroke="#2b2b28"/>
+<text x="68" y="232.5" font-size="12" text-anchor="end" fill="#8f8e86">750</text>
+<line x1="78" y1="150.0" x2="648" y2="150.0" stroke="#2b2b28"/>
+<text x="68" y="154.0" font-size="12" text-anchor="end" fill="#8f8e86">1,000</text>
+<text x="78.0" y="486" font-size="12" text-anchor="middle" fill="#8f8e86">1</text>
+<text x="220.5" y="486" font-size="12" text-anchor="middle" fill="#8f8e86">4</text>
+<text x="363.0" y="486" font-size="12" text-anchor="middle" fill="#8f8e86">8</text>
+<text x="505.5" y="486" font-size="12" text-anchor="middle" fill="#8f8e86">32</text>
+<text x="648.0" y="486" font-size="12" text-anchor="middle" fill="#8f8e86">64</text>
+<text x="363" y="510" font-size="12" text-anchor="middle" fill="#c3c2b7">requests sent at the same moment</text>
+<text x="68" y="138" font-size="12" text-anchor="end" fill="#c3c2b7">tok/s</text>
+<polyline fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="78.0,449.4 220.5,419.8 363.0,378.1 505.5,213.2 648.0,156.8"/>
+<circle cx="78.0" cy="449.4" r="4.5" fill="#3987e5" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="220.5" cy="419.8" r="4.5" fill="#3987e5" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="363.0" cy="378.1" r="4.5" fill="#3987e5" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="505.5" cy="213.2" r="4.5" fill="#3987e5" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="648.0" cy="156.8" r="4.5" fill="#3987e5" stroke="#1a1a19" stroke-width="2"/>
+<text x="660.0" y="160.8" font-size="12.5" fill="#f0efec"><tspan font-weight="600">978</tspan><tspan fill="#c3c2b7">  HyperQwen batch</tspan></text>
+<polyline fill="none" stroke="#d95926" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="78.0,429.2 220.5,364.4 363.0,332.7 505.5,334.6"/>
+<circle cx="78.0" cy="429.2" r="4.5" fill="#d95926" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="220.5" cy="364.4" r="4.5" fill="#d95926" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="363.0" cy="332.7" r="4.5" fill="#d95926" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="505.5" cy="334.6" r="4.5" fill="#d95926" stroke="#1a1a19" stroke-width="2"/>
+<text x="517.5" y="338.6" font-size="12.5" fill="#f0efec"><tspan font-weight="600">412</tspan><tspan fill="#c3c2b7">  HyperQwen MTP</tspan></text>
+<polyline fill="none" stroke="#199e70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="220.5,390.9 363.0,392.1 505.5,401.3"/>
+<circle cx="220.5" cy="390.9" r="4.5" fill="#199e70" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="363.0" cy="392.1" r="4.5" fill="#199e70" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="505.5" cy="401.3" r="4.5" fill="#199e70" stroke="#1a1a19" stroke-width="2"/>
+<text x="517.5" y="405.3" font-size="12.5" fill="#f0efec"><tspan font-weight="600">199.6</tspan><tspan fill="#c3c2b7">  megakernel</tspan></text>
+<polyline fill="none" stroke="#c98500" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="78.0,442.7 220.5,426.1 363.0,425.8 505.5,425.8"/>
+<circle cx="78.0" cy="442.7" r="4.5" fill="#c98500" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="220.5" cy="426.1" r="4.5" fill="#c98500" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="363.0" cy="425.8" r="4.5" fill="#c98500" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="505.5" cy="425.8" r="4.5" fill="#c98500" stroke="#1a1a19" stroke-width="2"/>
+<text x="517.5" y="429.8" font-size="12.5" fill="#f0efec"><tspan font-weight="600">121.8</tspan><tspan fill="#c3c2b7">  llama.cpp</tspan></text>
+<polyline fill="none" stroke="#d55181" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="78.0,444.3 220.5,448.6 363.0,445.6 505.5,447.5"/>
+<circle cx="78.0" cy="444.3" r="4.5" fill="#d55181" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="220.5" cy="448.6" r="4.5" fill="#d55181" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="363.0" cy="445.6" r="4.5" fill="#d55181" stroke="#1a1a19" stroke-width="2"/>
+<circle cx="505.5" cy="447.5" r="4.5" fill="#d55181" stroke="#1a1a19" stroke-width="2"/>
+<text x="517.5" y="451.5" font-size="12.5" fill="#f0efec"><tspan font-weight="600">52.6</tspan><tspan fill="#c3c2b7">  Ollama</tspan></text>
+<text x="28" y="542" font-size="11.5" fill="#8f8e86">Horizontal positions are evenly spaced, not to scale. megakernel's 4-slot mode has no single-chat run.</text>
+</svg>

@@ -1,0 +1,46 @@
+{"engine": "ollama", "model": "qwen3.8:27b", "test": "short", "when": "2026-11-29 21:52:48", "runs": 4, "tok_s": 60.9, "tok_s_min": 56.7, "tok_s_max": 67.0, "ttft_s": 0.48}
+{"engine": "ollama", "model": "qwen3.8:27b", "test": "parallel8", "when": "2026-11-29 21:53:29", "ok": 8, "errors": 0, "total_tok_s": 58.6, "wall_s": 41.0, "first_err": null}
+{"engine": "ollama", "model": "qwen3.8:27b", "test": "parallel32", "when": "2026-11-29 21:56:31", "ok": 32, "errors": 0, "total_tok_s": 52.6, "wall_s": 182.6, "first_err": null}
+{"engine": "ollama", "model": "qwen3.8:27b", "test": "long", "when": "2026-11-29 21:56:55", "prompt_tokens": 21060, "ttft_s": 17.4, "prefill_tok_s": 1208.0, "decode_tok_s": 69.2}
+{"engine": "ollama", "model": "qwen3.8:27b", "test": "parallel4", "when": "2026-11-29 22:06:15", "ok": 4, "errors": 0, "total_tok_s": 29.9, "wall_s": 40.2, "first_err": null}
+{"engine": "ollama", "model": "qwen3.8:27b", "test": "long", "when": "2026-11-29 22:06:45", "prompt_tokens": 21094, "ttft_s": 17.1, "prefill_tok_s": 1232.0, "decode_tok_s": 68.3, "found_code": true}
+{"engine": "megakernel", "model": "Qwen3.8-27B-UD-Q4_K_XL.gguf", "test": "short", "when": "2026-11-29 22:38:31", "runs": 4, "tok_s": 110.0, "tok_s_min": 99.2, "tok_s_max": 124.5, "ttft_s": 0.11}
+{"engine": "megakernel", "model": "Qwen3.8-27B-UD-Q4_K_XL.gguf", "test": "parallel4", "when": "2026-11-29 22:38:43", "ok": 4, "errors": 0, "total_tok_s": 99.9, "wall_s": 12.0, "first_err": null}
+{"engine": "megakernel", "model": "Qwen3.8-27B-UD-Q4_K_XL.gguf", "test": "parallel8", "when": "2026-11-29 22:39:05", "ok": 8, "errors": 0, "total_tok_s": 104.9, "wall_s": 22.9, "first_err": null}
+{"engine": "megakernel", "model": "Qwen3.8-27B-UD-Q4_K_XL.gguf", "test": "parallel32", "when": "2026-11-29 22:41:04", "ok": 32, "errors": 0, "total_tok_s": 81.3, "wall_s": 118.1, "first_err": null}
+{"engine": "megakernel", "model": "Qwen3.8-27B-UD-Q4_K_XL.gguf", "test": "long", "when": "2026-11-29 22:41:31", "prompt_tokens": 21136, "ttft_s": 12.4, "prefill_tok_s": 1704.0, "decode_tok_s": 100.1, "found_code": true, "note": "code found in the thinking text; first run hit the token cap before the visible answer"}
+{"engine": "megakernel-4slots", "model": "Qwen3.8-27B-UD-Q4_K_XL.gguf", "test": "parallel4", "when": "2026-11-29 22:42:32", "ok": 4, "errors": 0, "total_tok_s": 232.9, "wall_s": 5.2, "first_err": null}
+{"engine": "megakernel-4slots", "model": "Qwen3.8-27B-UD-Q4_K_XL.gguf", "test": "parallel8", "when": "2026-11-29 22:42:43", "ok": 8, "errors": 0, "total_tok_s": 229.0, "wall_s": 10.5, "first_err": null}
+{"engine": "megakernel-4slots", "model": "Qwen3.8-27B-UD-Q4_K_XL.gguf", "test": "parallel32", "when": "2026-11-29 22:43:31", "ok": 32, "errors": 0, "total_tok_s": 199.6, "wall_s": 48.1, "first_err": null}
+{"engine": "hyperqwen-dflash2", "model": "qwen3.8-27b", "test": "short", "when": "2026-11-29 23:16:10", "runs": 4, "tok_s": 139.6, "tok_s_min": 112.3, "tok_s_max": 170.7, "ttft_s": 0.22}
+{"engine": "hyperqwen-dflash2", "model": "qwen3.8-27b", "test": "parallel4", "when": "2026-11-29 23:16:15", "ok": 4, "errors": 0, "total_tok_s": 254.2, "wall_s": 4.7, "first_err": null}
+{"engine": "hyperqwen-dflash2", "model": "qwen3.8-27b", "test": "parallel8", "when": "2026-11-29 23:16:25", "ok": 8, "errors": 0, "total_tok_s": 240.7, "wall_s": 10.0, "first_err": null}
+{"engine": "hyperqwen-dflash2", "model": "qwen3.8-27b", "test": "parallel32", "when": "2026-11-29 23:17:01", "ok": 32, "errors": 0, "total_tok_s": 263.0, "wall_s": 36.5, "first_err": null}
+{"engine": "hyperqwen-dflash2", "model": "qwen3.8-27b", "test": "long", "when": "2026-11-29 23:17:45", "prompt_tokens": 21136, "ttft_s": 17.4, "prefill_tok_s": 1215.0, "decode_tok_s": 116.8, "found_code": true}
+{"engine": "hyperqwen-mtp-8bit", "model": "qwen3.8-27b", "test": "short", "when": "2026-11-29 23:26:14", "runs": 4, "tok_s": 110.8, "tok_s_min": 105.9, "tok_s_max": 119.2, "ttft_s": 0.19}
+{"engine": "hyperqwen-mtp-8bit", "model": "qwen3.8-27b", "test": "parallel4", "when": "2026-11-29 23:26:18", "ok": 4, "errors": 0, "total_tok_s": 317.3, "wall_s": 3.8, "first_err": null}
+{"engine": "hyperqwen-mtp-8bit", "model": "qwen3.8-27b", "test": "parallel8", "when": "2026-11-29 23:26:24", "ok": 8, "errors": 0, "total_tok_s": 418.2, "wall_s": 5.7, "first_err": null}
+{"engine": "hyperqwen-mtp-8bit", "model": "qwen3.8-27b", "test": "parallel32", "when": "2026-11-29 23:26:47", "ok": 32, "errors": 0, "total_tok_s": 412.0, "wall_s": 23.3, "first_err": null}
+{"engine": "hyperqwen-mtp-8bit", "model": "qwen3.8-27b", "test": "long", "when": "2026-11-29 23:27:39", "prompt_tokens": 21136, "ttft_s": 18.3, "prefill_tok_s": 1153.0, "decode_tok_s": 89.5, "found_code": true}
+{"engine": "hyperqwen-batch", "model": "qwen3.8-27b", "test": "short", "when": "2026-11-29 23:36:17", "runs": 4, "tok_s": 46.5, "tok_s_min": 40.7, "tok_s_max": 48.6, "ttft_s": 0.14}
+{"engine": "hyperqwen-batch", "model": "qwen3.8-27b", "test": "parallel4", "when": "2026-11-29 23:36:25", "ok": 4, "errors": 0, "total_tok_s": 140.9, "wall_s": 8.5, "first_err": null}
+{"engine": "hyperqwen-batch", "model": "qwen3.8-27b", "test": "parallel8", "when": "2026-11-29 23:36:34", "ok": 8, "errors": 0, "total_tok_s": 273.6, "wall_s": 8.8, "first_err": null}
+{"engine": "hyperqwen-batch", "model": "qwen3.8-27b", "test": "parallel32", "when": "2026-11-29 23:36:46", "ok": 32, "errors": 0, "total_tok_s": 798.8, "wall_s": 12.0, "first_err": null}
+{"engine": "hyperqwen-batch", "model": "qwen3.8-27b", "test": "parallel64", "when": "2026-11-29 23:37:06", "ok": 64, "errors": 0, "total_tok_s": 978.5, "wall_s": 19.6, "first_err": null}
+{"engine": "ninfer", "model": "qwen3.8-27b", "test": "short", "when": "2026-11-29 23:38:01", "runs": 4, "tok_s": 100.3, "tok_s_min": 87.3, "tok_s_max": 110.5, "ttft_s": 0.17}
+{"engine": "ninfer", "model": "qwen3.8-27b", "test": "parallel4", "when": "2026-11-29 23:38:17", "ok": 4, "errors": 0, "total_tok_s": 75.7, "wall_s": 15.8, "first_err": null}
+{"engine": "ninfer", "model": "qwen3.8-27b", "test": "parallel8", "when": "2026-11-29 23:38:51", "ok": 8, "errors": 0, "total_tok_s": 71.1, "wall_s": 33.7, "first_err": null}
+{"engine": "ninfer", "model": "qwen3.8-27b", "test": "parallel32", "when": "2026-11-29 23:40:02", "ok": 17, "errors": 15, "total_tok_s": 71.8, "wall_s": 71.0, "first_err": "HTTP 429: b'{\"error\":{\"code\":\"server_overloaded\",\"message\":\"inference request queue is full\",\"param\":null,\"type\":\"rate_limit_error\"}}'"}
+{"engine": "ninfer", "model": "qwen3.8-27b", "test": "long", "when": "2026-11-29 23:40:31", "prompt_tokens": 21136, "ttft_s": 8.1, "prefill_tok_s": 2616.0, "decode_tok_s": 122.8, "found_code": true}
+{"engine": "bonsai-2.5-ternary", "model": "bonsai", "test": "short", "when": "2026-11-29 23:41:12", "runs": 4, "tok_s": 115.6, "tok_s_min": 99.4, "tok_s_max": 127.8, "ttft_s": 0.52}
+{"engine": "bonsai-2.5-ternary", "model": "bonsai", "test": "parallel4", "when": "2026-11-29 23:41:20", "ok": 4, "errors": 0, "total_tok_s": 151.3, "wall_s": 7.9, "first_err": null}
+{"engine": "bonsai-2.5-ternary", "model": "bonsai", "test": "parallel8", "when": "2026-11-29 23:41:38", "ok": 8, "errors": 0, "total_tok_s": 131.2, "wall_s": 18.3, "first_err": null}
+{"engine": "bonsai-2.5-ternary", "model": "bonsai", "test": "parallel32", "when": "2026-11-29 23:42:51", "ok": 32, "errors": 0, "total_tok_s": 131.7, "wall_s": 72.9, "first_err": null}
+{"engine": "bonsai-2.5-ternary", "model": "bonsai", "test": "long", "when": "2026-11-29 23:43:30", "prompt_tokens": 21136, "ttft_s": 17.8, "prefill_tok_s": 1185.0, "decode_tok_s": 140.3, "found_code": true}
+{"engine": "ollama-recheck", "model": "qwen3.8:27b", "test": "short", "when": "2026-11-29 23:44:36", "runs": 4, "tok_s": 64.8, "tok_s_min": 54.1, "tok_s_max": 78.6, "ttft_s": 0.43}
+{"engine": "ollama-recheck", "model": "qwen3.8:27b", "test": "parallel4", "when": "2026-11-29 23:45:00", "ok": 4, "errors": 0, "total_tok_s": 49.2, "wall_s": 24.4, "first_err": null}
+{"engine": "llama.cpp-stock", "model": "qwen", "test": "short", "when": "2026-11-30 00:04:52", "runs": 4, "tok_s": 67.7, "tok_s_min": 57.9, "tok_s_max": 83.0, "ttft_s": 0.31}
+{"engine": "llama.cpp-stock", "model": "qwen", "test": "parallel4", "when": "2026-11-30 00:05:02", "ok": 4, "errors": 0, "total_tok_s": 120.7, "wall_s": 9.9, "first_err": null}
+{"engine": "llama.cpp-stock", "model": "qwen", "test": "parallel8", "when": "2026-11-30 00:05:21", "ok": 8, "errors": 0, "total_tok_s": 121.6, "wall_s": 19.7, "first_err": null}
+{"engine": "llama.cpp-stock", "model": "qwen", "test": "parallel32", "when": "2026-11-30 00:06:40", "ok": 32, "errors": 0, "total_tok_s": 121.8, "wall_s": 78.8, "first_err": null}
+{"engine": "llama.cpp-stock", "model": "qwen", "test": "long", "when": "2026-11-30 00:07:56", "prompt_tokens": 21136, "ttft_s": 17.0, "prefill_tok_s": 1242.0, "decode_tok_s": 50.9, "found_code": true}

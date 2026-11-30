@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 402" width="880" height="402" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Writing with 21k tokens already in context">
+<rect x="0.5" y="0.5" width="879" height="401" rx="12" fill="#1a1a19" stroke="#33332f"/>
+<text x="28" y="40" font-size="18" font-weight="600" fill="#f0efec">Writing with 21k tokens already in context</text>
+<text x="28" y="62" font-size="13" fill="#c3c2b7">Output tokens per second after the long prompt has been read. Higher is better.</text>
+<line x1="238" y1="86" x2="238" y2="350" stroke="#33332f"/>
+<text x="226" y="106" font-size="13" text-anchor="end" fill="#f0efec" font-weight="600">Ternary Bonsai 2.5 *</text>
+<path d="M238,92 h529.3 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-529.3 z" fill="#3987e5"/>
+<text x="779.3" y="106" font-size="13" font-weight="600" fill="#f0efec">140.3<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="144" font-size="13" text-anchor="end" fill="#f0efec">NInfer</text>
+<path d="M238,130 h462.8 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-462.8 z" fill="#3987e5"/>
+<text x="712.8" y="144" font-size="13" font-weight="600" fill="#f0efec">122.8<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="182" font-size="13" text-anchor="end" fill="#f0efec">HyperQwen (DFlash2)</text>
+<path d="M238,168 h440.0 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-440.0 z" fill="#3987e5"/>
+<text x="690.0" y="182" font-size="13" font-weight="600" fill="#f0efec">116.8<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="220" font-size="13" text-anchor="end" fill="#f0efec">megakernel</text>
+<path d="M238,206 h376.5 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-376.5 z" fill="#3987e5"/>
+<text x="626.5" y="220" font-size="13" font-weight="600" fill="#f0efec">100.1<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="258" font-size="13" text-anchor="end" fill="#f0efec">HyperQwen (MTP, 8-bit KV)</text>
+<path d="M238,244 h336.2 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-336.2 z" fill="#3987e5"/>
+<text x="586.2" y="258" font-size="13" font-weight="600" fill="#f0efec">89.5<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="296" font-size="13" text-anchor="end" fill="#f0efec">Ollama (baseline)</text>
+<path d="M238,282 h255.6 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-255.6 z" fill="#77766f"/>
+<text x="505.6" y="296" font-size="13" font-weight="600" fill="#f0efec">68.3<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="334" font-size="13" text-anchor="end" fill="#f0efec">llama.cpp (stock, 4 slots)</text>
+<path d="M238,320 h189.5 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-189.5 z" fill="#3987e5"/>
+<text x="439.5" y="334" font-size="13" font-weight="600" fill="#f0efec">50.9<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="28" y="384" font-size="11.5" fill="#8f8e86">* Ternary Bonsai is a 1.76-bit re-quantisation of the model; every other row runs a 4-bit build.</text>
+</svg>

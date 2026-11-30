@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="One chat at a time: output speed">
+<rect x="0.5" y="0.5" width="879" height="499" rx="12" fill="#1a1a19" stroke="#33332f"/>
+<text x="28" y="40" font-size="18" font-weight="600" fill="#f0efec">One chat at a time: output speed</text>
+<text x="28" y="62" font-size="13" fill="#c3c2b7">Tokens per second on short prompts, mean of 4 runs, 400-token answers. Higher is better.</text>
+<line x1="238" y1="86" x2="238" y2="426" stroke="#33332f"/>
+<text x="226" y="106" font-size="13" text-anchor="end" fill="#f0efec" font-weight="600">HyperQwen (DFlash2)</text>
+<path d="M238,92 h529.3 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-529.3 z" fill="#3987e5"/>
+<text x="779.3" y="106" font-size="13" font-weight="600" fill="#f0efec">139.6<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="144" font-size="13" text-anchor="end" fill="#f0efec">Ternary Bonsai 2.5 *</text>
+<path d="M238,130 h437.6 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-437.6 z" fill="#3987e5"/>
+<text x="687.6" y="144" font-size="13" font-weight="600" fill="#f0efec">115.6<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="182" font-size="13" text-anchor="end" fill="#f0efec">HyperQwen (MTP, 8-bit KV)</text>
+<path d="M238,168 h419.3 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-419.3 z" fill="#3987e5"/>
+<text x="669.3" y="182" font-size="13" font-weight="600" fill="#f0efec">110.8<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="220" font-size="13" text-anchor="end" fill="#f0efec">megakernel</text>
+<path d="M238,206 h416.2 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-416.2 z" fill="#3987e5"/>
+<text x="666.2" y="220" font-size="13" font-weight="600" fill="#f0efec">110<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="258" font-size="13" text-anchor="end" fill="#f0efec">NInfer</text>
+<path d="M238,244 h379.2 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-379.2 z" fill="#3987e5"/>
+<text x="629.2" y="258" font-size="13" font-weight="600" fill="#f0efec">100.3<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="296" font-size="13" text-anchor="end" fill="#f0efec">llama.cpp (stock, 4 slots)</text>
+<path d="M238,282 h254.6 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-254.6 z" fill="#3987e5"/>
+<text x="504.6" y="296" font-size="13" font-weight="600" fill="#f0efec">67.7<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="334" font-size="13" text-anchor="end" fill="#f0efec">Ollama (baseline)</text>
+<path d="M238,320 h235.9 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-235.9 z" fill="#77766f"/>
+<text x="485.9" y="334" font-size="13" font-weight="600" fill="#f0efec">62.8<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="372" font-size="13" text-anchor="end" fill="#f0efec">Stock vLLM + MTP (video) †</text>
+<path d="M238,358 h229.0 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-229.0 z" fill="#4a4a45"/>
+<text x="479.0" y="372" font-size="13" font-weight="600" fill="#f0efec">61<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<text x="226" y="410" font-size="13" text-anchor="end" fill="#f0efec">HyperQwen (batch mode)</text>
+<path d="M238,396 h173.7 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-173.7 z" fill="#3987e5"/>
+<text x="423.7" y="410" font-size="13" font-weight="600" fill="#f0efec">46.5<tspan font-weight="400" fill="#8f8e86"> tok/s</tspan></text>
+<rect x="28" y="447" width="14" height="10" rx="2" fill="#3987e5"/>
+<text x="48" y="456" font-size="12" fill="#c3c2b7">measured here</text>
+<rect x="145" y="447" width="14" height="10" rx="2" fill="#77766f"/>
+<text x="165" y="456" font-size="12" fill="#c3c2b7">Ollama baseline</text>
+<rect x="275" y="447" width="14" height="10" rx="2" fill="#4a4a45"/>
+<text x="295" y="456" font-size="12" fill="#c3c2b7">† quoted from the weightsnwonders video, not measured here</text>
+<text x="28" y="482" font-size="11.5" fill="#8f8e86">* Ternary Bonsai is a 1.76-bit re-quantisation of the model; every other row runs a 4-bit build.</text>
+</svg>
